@@ -1,0 +1,13 @@
+port_id,port_name,country,region,lat,lon,port_type,base_congestion
+P01,JNPT,India,West,18.93,72.94,Container,0.75
+P02,Mundra,India,West,22.73,69.71,Container,0.65
+P03,Deendayal,India,West,23.02,70.22,Bulk,0.55
+P04,Chennai,India,East,13.08,80.29,Container,0.6
+P05,Paradip,India,East,20.26,86.67,Bulk,0.5
+P06,Vizag,India,East,17.68,83.28,Bulk,0.55
+P07,Cochin,India,South,9.96,76.24,Container,0.5
+P08,New Mangalore,India,West,12.92,74.81,Tanker,0.45
+P09,Mormugao,India,West,15.41,73.8,Bulk,0.4
+P10,Tuticorin,India,South,8.76,78.13,Container,0.45
+P11,Kolkata,India,East,22.55,88.33,Container,0.5
+P12,Haldia,India,East,21.96,88.07,Bulk,0.48

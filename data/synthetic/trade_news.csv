@@ -1,0 +1,470 @@
+news_id,region_name,publish_ts,event_type,headline,sentiment_score,disruption_score
+N00336,Strait of Hormuz,2022-01-02,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.559,0.596
+N00446,Bay of Bengal,2022-01-05,closure,Port closure announced at Bay of Bengal due to infrastructure damage,-0.989,1.0
+N00251,Bay of Bengal,2022-01-05,normal,Trade flows operating normally through Bay of Bengal corridor,0.156,0.085
+N00073,Bay of Bengal,2022-01-09,recovery,Port congestion easing at Bay of Bengal terminals after clearance,0.429,0.14
+N00148,Strait of Hormuz,2022-01-13,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.735,0.751
+N00380,Red Sea,2022-01-17,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.651,0.709
+N00180,East India,2022-01-17,storm,"Cyclone warning issued for East India coast, ports on alert",-0.757,0.941
+N00061,Red Sea,2022-01-23,normal,Trade flows operating normally through Red Sea corridor,0.225,0.148
+N00412,East India,2022-01-24,normal,Trade flows operating normally through East India corridor,-0.037,0.098
+N00409,West India,2022-01-25,congestion,Severe congestion reported at West India container terminals,-0.516,0.534
+N00161,Red Sea,2022-01-25,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.807,1.0
+N00458,Arabian Sea,2022-01-26,closure,Port closure announced at Arabian Sea due to infrastructure damage,-1.061,0.935
+N00236,Malacca Strait,2022-01-27,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.687,0.884
+N00183,East India,2022-01-31,sanction,New trade sanctions impact cargo flows through East India,-0.586,0.597
+N00386,East India,2022-02-01,sanction,New trade sanctions impact cargo flows through East India,-0.474,0.809
+N00085,Strait of Hormuz,2022-02-03,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.41,0.562
+N00399,Arabian Sea,2022-02-03,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.726,0.856
+N00434,Malacca Strait,2022-02-08,strike,Dock workers strike at Malacca Strait ports causes vessel delays,-0.713,0.791
+N00329,East India,2022-02-08,sanction,New trade sanctions impact cargo flows through East India,-0.743,0.694
+N00293,Strait of Hormuz,2022-02-10,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.743,0.922
+N00375,Bay of Bengal,2022-02-11,normal,Trade flows operating normally through Bay of Bengal corridor,0.114,0.055
+N00069,Red Sea,2022-02-15,normal,Trade flows operating normally through Red Sea corridor,0.001,0.082
+N00129,West India,2022-02-15,normal,Trade flows operating normally through West India corridor,0.206,0.099
+N00172,West India,2022-02-20,normal,Trade flows operating normally through West India corridor,0.338,0.043
+N00318,East India,2022-02-20,war_risk,War risk surcharge applied to East India shipping lanes,-0.879,0.963
+N00312,East India,2022-02-23,war_risk,War risk surcharge applied to East India shipping lanes,-0.815,0.943
+N00175,East India,2022-03-02,congestion,Severe congestion reported at East India container terminals,-0.648,0.667
+N00307,Bay of Bengal,2022-03-02,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.604,0.815
+N00275,Arabian Sea,2022-03-02,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.73,0.844
+N00048,Strait of Hormuz,2022-03-05,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.802,0.881
+N00118,Arabian Sea,2022-03-11,strike,Dock workers strike at Arabian Sea ports causes vessel delays,-0.688,0.803
+N00008,Bay of Bengal,2022-03-17,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.418,0.758
+N00439,Malacca Strait,2022-03-18,normal,Trade flows operating normally through Malacca Strait corridor,0.094,0.086
+N00092,Red Sea,2022-03-19,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.981,0.976
+N00012,Strait of Hormuz,2022-03-19,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.908,0.98
+N00041,Bay of Bengal,2022-03-19,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.775,0.852
+N00381,West India,2022-03-24,recovery,Port congestion easing at West India terminals after clearance,0.345,0.156
+N00082,Malacca Strait,2022-03-24,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.934,0.836
+N00362,Malacca Strait,2022-03-29,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.716,0.897
+N00204,Strait of Hormuz,2022-03-30,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.564,0.734
+N00373,Bay of Bengal,2022-03-30,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.779,0.84
+N00035,Bay of Bengal,2022-04-07,normal,Trade flows operating normally through Bay of Bengal corridor,-0.1,0.135
+N00163,West India,2022-04-07,strike,Dock workers strike at West India ports causes vessel delays,-0.866,0.848
+N00294,Malacca Strait,2022-04-14,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.761,0.819
+N00221,West India,2022-04-16,war_risk,War risk surcharge applied to West India shipping lanes,-0.741,0.938
+N00371,Malacca Strait,2022-04-16,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.896,0.979
+N00454,Malacca Strait,2022-04-17,sanction,New trade sanctions impact cargo flows through Malacca Strait,-0.513,0.69
+N00435,West India,2022-04-18,closure,Port closure announced at West India due to infrastructure damage,-0.896,1.0
+N00276,Strait of Hormuz,2022-04-18,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.506,0.524
+N00333,Red Sea,2022-04-19,normal,Trade flows operating normally through Red Sea corridor,0.057,0.051
+N00330,East India,2022-04-19,war_risk,War risk surcharge applied to East India shipping lanes,-0.88,0.912
+N00455,Arabian Sea,2022-04-24,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.525,0.614
+N00001,Strait of Hormuz,2022-04-27,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.795,0.904
+N00457,Arabian Sea,2022-04-27,congestion,Severe congestion reported at Arabian Sea container terminals,-0.437,0.689
+N00231,Malacca Strait,2022-04-29,normal,Trade flows operating normally through Malacca Strait corridor,0.166,0.086
+N00301,Malacca Strait,2022-04-30,congestion,Severe congestion reported at Malacca Strait container terminals,-0.341,0.612
+N00010,East India,2022-05-04,closure,Port closure announced at East India due to infrastructure damage,-0.782,0.964
+N00377,Strait of Hormuz,2022-05-06,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-1.002,0.879
+N00156,Malacca Strait,2022-05-06,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.96,0.972
+N00051,Strait of Hormuz,2022-05-10,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.779,0.829
+N00067,Malacca Strait,2022-05-15,normal,Trade flows operating normally through Malacca Strait corridor,-0.023,0.106
+N00460,Bay of Bengal,2022-05-20,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.641,0.704
+N00424,Bay of Bengal,2022-05-21,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.71,0.913
+N00309,Strait of Hormuz,2022-05-30,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.932,0.993
+N00429,Strait of Hormuz,2022-06-01,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.388,0.644
+N00433,Bay of Bengal,2022-06-02,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.338,0.585
+N00079,West India,2022-06-05,closure,Port closure announced at West India due to infrastructure damage,-0.885,0.975
+N00247,Bay of Bengal,2022-06-08,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.703,0.899
+N00049,Red Sea,2022-06-08,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.96,0.949
+N00047,Red Sea,2022-06-12,closure,Port closure announced at Red Sea due to infrastructure damage,-0.654,1.0
+N00394,Bay of Bengal,2022-06-12,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.65,0.637
+N00254,Red Sea,2022-06-19,normal,Trade flows operating normally through Red Sea corridor,0.233,0.102
+N00222,Malacca Strait,2022-06-20,congestion,Severe congestion reported at Malacca Strait container terminals,-0.508,0.612
+N00145,Arabian Sea,2022-06-23,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.705,1.0
+N00037,Strait of Hormuz,2022-06-24,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.741,0.732
+N00229,Red Sea,2022-06-25,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.827,0.872
+N00065,Malacca Strait,2022-07-05,sanction,New trade sanctions impact cargo flows through Malacca Strait,-0.432,0.637
+N00135,West India,2022-07-07,recovery,Port congestion easing at West India terminals after clearance,0.353,0.253
+N00196,Red Sea,2022-07-10,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.752,0.901
+N00466,Arabian Sea,2022-07-14,congestion,Severe congestion reported at Arabian Sea container terminals,-0.277,0.547
+N00267,East India,2022-07-14,strike,Dock workers strike at East India ports causes vessel delays,-0.77,0.707
+N00282,Bay of Bengal,2022-07-15,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.59,0.616
+N00111,Strait of Hormuz,2022-07-15,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.674,0.948
+N00286,Malacca Strait,2022-07-17,normal,Trade flows operating normally through Malacca Strait corridor,0.166,0.164
+N00237,West India,2022-07-17,normal,Trade flows operating normally through West India corridor,0.037,0.007
+N00404,West India,2022-07-19,normal,Trade flows operating normally through West India corridor,-0.032,0.132
+N00395,Bay of Bengal,2022-07-20,closure,Port closure announced at Bay of Bengal due to infrastructure damage,-0.988,1.0
+N00436,Arabian Sea,2022-07-20,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.44,0.207
+N00213,Bay of Bengal,2022-07-21,closure,Port closure announced at Bay of Bengal due to infrastructure damage,-0.938,1.0
+N00212,Bay of Bengal,2022-07-25,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.613,0.94
+N00227,Red Sea,2022-07-28,sanction,New trade sanctions impact cargo flows through Red Sea,-0.404,0.738
+N00198,West India,2022-07-29,storm,"Cyclone warning issued for West India coast, ports on alert",-0.82,0.893
+N00160,Malacca Strait,2022-07-31,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.859,0.856
+N00091,Red Sea,2022-07-31,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.473,0.791
+N00298,West India,2022-07-31,war_risk,War risk surcharge applied to West India shipping lanes,-0.68,0.917
+N00250,Strait of Hormuz,2022-08-06,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.695,0.774
+N00098,East India,2022-08-12,recovery,Port congestion easing at East India terminals after clearance,0.382,0.182
+N00288,West India,2022-08-16,normal,Trade flows operating normally through West India corridor,0.011,0.15
+N00316,West India,2022-08-24,war_risk,War risk surcharge applied to West India shipping lanes,-0.722,0.94
+N00181,Bay of Bengal,2022-08-25,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.959,0.964
+N00397,Strait of Hormuz,2022-08-28,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.417,0.584
+N00402,East India,2022-09-03,strike,Dock workers strike at East India ports causes vessel delays,-0.691,0.739
+N00131,Strait of Hormuz,2022-09-06,normal,Trade flows operating normally through Strait of Hormuz corridor,0.073,0.092
+N00119,Strait of Hormuz,2022-09-06,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.781,0.779
+N00255,Arabian Sea,2022-09-07,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.83,1.0
+N00389,Bay of Bengal,2022-09-08,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.694,0.872
+N00195,West India,2022-09-12,war_risk,War risk surcharge applied to West India shipping lanes,-0.928,0.882
+N00452,Malacca Strait,2022-09-19,closure,Port closure announced at Malacca Strait due to infrastructure damage,-1.016,0.999
+N00246,Red Sea,2022-09-20,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.757,0.834
+N00437,East India,2022-09-21,normal,Trade flows operating normally through East India corridor,0.084,0.142
+N00324,West India,2022-09-24,strike,Dock workers strike at West India ports causes vessel delays,-0.776,0.75
+N00387,Malacca Strait,2022-09-24,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.617,0.915
+N00252,Strait of Hormuz,2022-09-29,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.66,0.8
+N00005,Strait of Hormuz,2022-09-30,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.624,0.712
+N00038,East India,2022-10-06,storm,"Cyclone warning issued for East India coast, ports on alert",-0.64,1.0
+N00413,Bay of Bengal,2022-10-08,recovery,Port congestion easing at Bay of Bengal terminals after clearance,0.45,0.162
+N00406,Arabian Sea,2022-10-09,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.849,0.973
+N00192,East India,2022-10-11,congestion,Severe congestion reported at East India container terminals,-0.477,0.559
+N00033,Malacca Strait,2022-10-14,congestion,Severe congestion reported at Malacca Strait container terminals,-0.438,0.6
+N00317,Bay of Bengal,2022-10-20,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.853,0.842
+N00124,Malacca Strait,2022-10-21,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.433,0.225
+N00087,East India,2022-10-26,sanction,New trade sanctions impact cargo flows through East India,-0.672,0.776
+N00340,Bay of Bengal,2022-10-28,normal,Trade flows operating normally through Bay of Bengal corridor,-0.083,0.087
+N00338,Bay of Bengal,2022-10-29,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.757,0.751
+N00385,Malacca Strait,2022-10-29,congestion,Severe congestion reported at Malacca Strait container terminals,-0.62,0.524
+N00287,Bay of Bengal,2022-11-01,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.671,0.619
+N00382,East India,2022-11-03,sanction,New trade sanctions impact cargo flows through East India,-0.444,0.675
+N00241,Bay of Bengal,2022-11-07,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.325,0.7
+N00076,Arabian Sea,2022-11-07,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.679,0.917
+N00392,Bay of Bengal,2022-11-08,normal,Trade flows operating normally through Bay of Bengal corridor,0.215,0.152
+N00018,Red Sea,2022-11-12,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.681,0.958
+N00167,Arabian Sea,2022-11-12,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.482,0.05
+N00052,Strait of Hormuz,2022-11-14,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.772,1.0
+N00328,Bay of Bengal,2022-11-22,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.832,0.936
+N00193,Bay of Bengal,2022-11-24,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.68,0.77
+N00450,Bay of Bengal,2022-11-25,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.742,0.871
+N00177,Malacca Strait,2022-11-26,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.8,0.872
+N00297,West India,2022-12-08,sanction,New trade sanctions impact cargo flows through West India,-0.49,0.637
+N00209,East India,2022-12-12,closure,Port closure announced at East India due to infrastructure damage,-0.766,1.0
+N00342,Arabian Sea,2022-12-12,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.914,0.89
+N00401,West India,2022-12-15,strike,Dock workers strike at West India ports causes vessel delays,-0.803,0.791
+N00464,Red Sea,2022-12-15,closure,Port closure announced at Red Sea due to infrastructure damage,-0.84,1.0
+N00117,Strait of Hormuz,2022-12-15,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.848,1.0
+N00059,Red Sea,2022-12-16,congestion,Severe congestion reported at Red Sea container terminals,-0.287,0.565
+N00109,Red Sea,2022-12-16,normal,Trade flows operating normally through Red Sea corridor,-0.094,0.172
+N00334,East India,2022-12-19,recovery,Port congestion easing at East India terminals after clearance,0.446,0.16
+N00042,West India,2022-12-19,congestion,Severe congestion reported at West India container terminals,-0.412,0.624
+N00459,Malacca Strait,2022-12-20,normal,Trade flows operating normally through Malacca Strait corridor,-0.023,0.193
+N00325,West India,2022-12-25,congestion,Severe congestion reported at West India container terminals,-0.373,0.58
+N00106,Strait of Hormuz,2022-12-27,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.824,0.81
+N00271,East India,2022-12-30,closure,Port closure announced at East India due to infrastructure damage,-0.827,1.0
+N00007,East India,2022-12-31,closure,Port closure announced at East India due to infrastructure damage,-0.84,0.989
+N00415,West India,2023-01-01,strike,Dock workers strike at West India ports causes vessel delays,-0.677,0.766
+N00136,Arabian Sea,2023-01-02,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.81,1.0
+N00331,West India,2023-01-04,normal,Trade flows operating normally through West India corridor,0.038,0.141
+N00206,Arabian Sea,2023-01-05,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.569,0.247
+N00071,West India,2023-01-05,storm,"Cyclone warning issued for West India coast, ports on alert",-0.805,0.917
+N00084,East India,2023-01-06,closure,Port closure announced at East India due to infrastructure damage,-0.924,1.0
+N00166,Strait of Hormuz,2023-01-23,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.482,0.246
+N00134,West India,2023-01-23,closure,Port closure announced at West India due to infrastructure damage,-0.734,0.888
+N00248,Malacca Strait,2023-01-29,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.827,0.96
+N00062,Red Sea,2023-01-30,normal,Trade flows operating normally through Red Sea corridor,0.113,0.089
+N00367,Red Sea,2023-01-31,recovery,Port congestion easing at Red Sea terminals after clearance,0.493,0.212
+N00364,West India,2023-02-01,normal,Trade flows operating normally through West India corridor,0.217,0.103
+N00020,West India,2023-02-01,congestion,Severe congestion reported at West India container terminals,-0.394,0.592
+N00319,Arabian Sea,2023-02-01,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.574,1.0
+N00029,West India,2023-02-03,closure,Port closure announced at West India due to infrastructure damage,-0.842,1.0
+N00369,West India,2023-02-14,congestion,Severe congestion reported at West India container terminals,-0.387,0.593
+N00097,Bay of Bengal,2023-02-14,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.489,0.591
+N00168,East India,2023-02-16,strike,Dock workers strike at East India ports causes vessel delays,-0.568,0.782
+N00208,Arabian Sea,2023-02-24,congestion,Severe congestion reported at Arabian Sea container terminals,-0.729,0.594
+N00090,Malacca Strait,2023-02-28,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.854,0.884
+N00072,Strait of Hormuz,2023-03-04,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.881,0.999
+N00353,Arabian Sea,2023-03-04,war_risk,War risk surcharge applied to Arabian Sea shipping lanes,-0.743,0.831
+N00315,Malacca Strait,2023-03-05,congestion,Severe congestion reported at Malacca Strait container terminals,-0.413,0.595
+N00215,Arabian Sea,2023-03-05,war_risk,War risk surcharge applied to Arabian Sea shipping lanes,-0.578,0.873
+N00015,Strait of Hormuz,2023-03-07,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.671,0.643
+N00089,East India,2023-03-08,strike,Dock workers strike at East India ports causes vessel delays,-0.625,0.843
+N00456,West India,2023-03-08,war_risk,War risk surcharge applied to West India shipping lanes,-0.86,0.781
+N00280,Arabian Sea,2023-03-11,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.973,1.0
+N00200,West India,2023-03-12,congestion,Severe congestion reported at West India container terminals,-0.585,0.569
+N00266,Malacca Strait,2023-03-12,congestion,Severe congestion reported at Malacca Strait container terminals,-0.511,0.631
+N00273,Arabian Sea,2023-03-17,congestion,Severe congestion reported at Arabian Sea container terminals,-0.504,0.568
+N00279,Bay of Bengal,2023-03-21,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.836,0.899
+N00463,Malacca Strait,2023-03-22,strike,Dock workers strike at Malacca Strait ports causes vessel delays,-0.831,0.831
+N00210,West India,2023-03-24,storm,"Cyclone warning issued for West India coast, ports on alert",-0.894,0.885
+N00416,Arabian Sea,2023-03-25,normal,Trade flows operating normally through Arabian Sea corridor,0.048,0.128
+N00115,East India,2023-03-28,congestion,Severe congestion reported at East India container terminals,-0.54,0.541
+N00123,Strait of Hormuz,2023-04-09,normal,Trade flows operating normally through Strait of Hormuz corridor,0.179,0.075
+N00300,Red Sea,2023-04-09,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.903,0.979
+N00044,East India,2023-04-10,sanction,New trade sanctions impact cargo flows through East India,-0.479,0.663
+N00400,Strait of Hormuz,2023-04-11,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-1.028,1.0
+N00162,Strait of Hormuz,2023-04-13,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.696,0.84
+N00153,East India,2023-04-21,strike,Dock workers strike at East India ports causes vessel delays,-0.864,0.811
+N00094,Bay of Bengal,2023-04-29,normal,Trade flows operating normally through Bay of Bengal corridor,0.174,0.052
+N00154,Strait of Hormuz,2023-05-01,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.435,0.239
+N00262,Bay of Bengal,2023-05-08,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.872,0.867
+N00243,Red Sea,2023-05-13,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.583,0.778
+N00086,Red Sea,2023-05-13,closure,Port closure announced at Red Sea due to infrastructure damage,-0.904,1.0
+N00292,Malacca Strait,2023-05-14,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.722,0.834
+N00101,Strait of Hormuz,2023-05-15,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.615,0.898
+N00278,Bay of Bengal,2023-05-16,closure,Port closure announced at Bay of Bengal due to infrastructure damage,-1.014,1.0
+N00197,Bay of Bengal,2023-05-18,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.51,0.652
+N00453,Strait of Hormuz,2023-05-19,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.367,0.546
+N00360,Malacca Strait,2023-05-20,strike,Dock workers strike at Malacca Strait ports causes vessel delays,-0.798,0.728
+N00132,Bay of Bengal,2023-05-23,recovery,Port congestion easing at Bay of Bengal terminals after clearance,0.415,0.217
+N00388,Strait of Hormuz,2023-05-24,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.539,0.629
+N00327,Strait of Hormuz,2023-05-26,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.781,0.904
+N00139,Arabian Sea,2023-05-27,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.61,0.195
+N00107,Bay of Bengal,2023-05-30,normal,Trade flows operating normally through Bay of Bengal corridor,0.103,0.037
+N00447,Malacca Strait,2023-05-30,congestion,Severe congestion reported at Malacca Strait container terminals,-0.627,0.581
+N00223,West India,2023-06-01,recovery,Port congestion easing at West India terminals after clearance,0.526,0.184
+N00127,Red Sea,2023-06-03,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.873,0.946
+N00155,Bay of Bengal,2023-06-03,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.74,0.942
+N00245,Red Sea,2023-06-06,normal,Trade flows operating normally through Red Sea corridor,0.067,0.093
+N00100,Red Sea,2023-06-12,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.885,0.851
+N00040,Strait of Hormuz,2023-06-16,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.423,0.284
+N00144,Red Sea,2023-06-17,recovery,Port congestion easing at Red Sea terminals after clearance,0.563,0.18
+N00186,West India,2023-06-17,war_risk,War risk surcharge applied to West India shipping lanes,-0.887,0.918
+N00045,Arabian Sea,2023-06-22,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.579,0.752
+N00384,Strait of Hormuz,2023-06-28,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.776,0.823
+N00102,Strait of Hormuz,2023-06-29,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.67,0.626
+N00295,Malacca Strait,2023-06-30,sanction,New trade sanctions impact cargo flows through Malacca Strait,-0.661,0.673
+N00419,Strait of Hormuz,2023-07-11,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.85,1.0
+N00199,Red Sea,2023-07-12,closure,Port closure announced at Red Sea due to infrastructure damage,-1.018,0.976
+N00011,East India,2023-07-13,strike,Dock workers strike at East India ports causes vessel delays,-0.649,0.835
+N00233,Bay of Bengal,2023-07-17,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.637,0.71
+N00465,Malacca Strait,2023-07-28,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.649,0.191
+N00383,East India,2023-07-29,normal,Trade flows operating normally through East India corridor,0.05,0.135
+N00189,Strait of Hormuz,2023-08-05,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.862,0.899
+N00205,Strait of Hormuz,2023-08-06,normal,Trade flows operating normally through Strait of Hormuz corridor,-0.029,0.033
+N00289,Bay of Bengal,2023-08-12,recovery,Port congestion easing at Bay of Bengal terminals after clearance,0.56,0.185
+N00064,Strait of Hormuz,2023-08-13,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.663,0.671
+N00016,Red Sea,2023-08-20,congestion,Severe congestion reported at Red Sea container terminals,-0.607,0.607
+N00194,West India,2023-08-23,war_risk,War risk surcharge applied to West India shipping lanes,-0.907,0.974
+N00272,Strait of Hormuz,2023-08-24,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.722,1.0
+N00398,West India,2023-08-29,storm,"Cyclone warning issued for West India coast, ports on alert",-0.856,0.947
+N00344,Strait of Hormuz,2023-08-31,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.502,0.747
+N00405,Malacca Strait,2023-09-01,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.713,0.885
+N00171,Bay of Bengal,2023-09-01,closure,Port closure announced at Bay of Bengal due to infrastructure damage,-0.692,1.0
+N00376,Malacca Strait,2023-09-04,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.501,0.199
+N00407,Red Sea,2023-09-08,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.694,0.978
+N00104,Malacca Strait,2023-09-15,congestion,Severe congestion reported at Malacca Strait container terminals,-0.493,0.681
+N00121,Bay of Bengal,2023-09-17,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.587,0.783
+N00421,Malacca Strait,2023-09-18,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.742,0.114
+N00411,Malacca Strait,2023-09-20,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.718,0.849
+N00304,Bay of Bengal,2023-09-21,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.712,0.88
+N00425,West India,2023-09-21,closure,Port closure announced at West India due to infrastructure damage,-1.069,1.0
+N00149,Bay of Bengal,2023-09-22,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.409,0.602
+N00224,Arabian Sea,2023-09-22,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.795,0.982
+N00120,Strait of Hormuz,2023-09-23,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.516,0.526
+N00216,Arabian Sea,2023-09-23,congestion,Severe congestion reported at Arabian Sea container terminals,-0.527,0.552
+N00088,Arabian Sea,2023-09-24,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.521,0.196
+N00207,West India,2023-09-26,closure,Port closure announced at West India due to infrastructure damage,-0.867,0.979
+N00432,Arabian Sea,2023-10-04,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.574,0.226
+N00179,West India,2023-10-05,sanction,New trade sanctions impact cargo flows through West India,-0.554,0.758
+N00043,Arabian Sea,2023-10-06,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.685,0.675
+N00116,Arabian Sea,2023-10-08,strike,Dock workers strike at Arabian Sea ports causes vessel delays,-0.615,0.806
+N00110,Strait of Hormuz,2023-10-10,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.712,0.937
+N00125,Arabian Sea,2023-10-15,congestion,Severe congestion reported at Arabian Sea container terminals,-0.665,0.648
+N00244,Strait of Hormuz,2023-10-16,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.915,0.996
+N00270,Strait of Hormuz,2023-10-18,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.728,0.881
+N00113,West India,2023-10-19,recovery,Port congestion easing at West India terminals after clearance,0.451,0.24
+N00366,West India,2023-10-23,normal,Trade flows operating normally through West India corridor,0.084,0.057
+N00151,West India,2023-10-24,normal,Trade flows operating normally through West India corridor,-0.009,0.162
+N00408,Arabian Sea,2023-10-26,normal,Trade flows operating normally through Arabian Sea corridor,0.053,0.067
+N00105,East India,2023-10-26,storm,"Cyclone warning issued for East India coast, ports on alert",-0.704,0.866
+N00080,West India,2023-10-27,congestion,Severe congestion reported at West India container terminals,-0.497,0.644
+N00284,West India,2023-10-30,recovery,Port congestion easing at West India terminals after clearance,0.654,0.249
+N00103,Malacca Strait,2023-11-02,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.83,0.964
+N00030,Arabian Sea,2023-11-07,war_risk,War risk surcharge applied to Arabian Sea shipping lanes,-0.935,0.857
+N00054,Strait of Hormuz,2023-11-10,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.459,0.601
+N00013,Malacca Strait,2023-11-11,congestion,Severe congestion reported at Malacca Strait container terminals,-0.629,0.644
+N00234,West India,2023-11-11,normal,Trade flows operating normally through West India corridor,0.081,0.087
+N00093,Malacca Strait,2023-11-11,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.803,0.873
+N00305,Arabian Sea,2023-11-12,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.539,0.237
+N00114,West India,2023-11-16,war_risk,War risk surcharge applied to West India shipping lanes,-0.806,0.921
+N00414,East India,2023-11-19,closure,Port closure announced at East India due to infrastructure damage,-0.893,1.0
+N00143,Strait of Hormuz,2023-11-20,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.457,0.268
+N00348,Malacca Strait,2023-11-20,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.735,0.878
+N00235,West India,2023-11-23,normal,Trade flows operating normally through West India corridor,0.189,0.104
+N00403,Red Sea,2023-11-26,closure,Port closure announced at Red Sea due to infrastructure damage,-0.913,1.0
+N00339,Bay of Bengal,2023-11-26,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.918,0.908
+N00182,Red Sea,2023-11-26,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.723,0.75
+N00256,Strait of Hormuz,2023-11-28,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.468,0.663
+N00025,Arabian Sea,2023-11-29,normal,Trade flows operating normally through Arabian Sea corridor,0.057,0.083
+N00050,East India,2023-12-01,war_risk,War risk surcharge applied to East India shipping lanes,-0.931,0.867
+N00299,Strait of Hormuz,2023-12-05,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.711,0.878
+N00313,Malacca Strait,2023-12-08,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.426,0.153
+N00281,West India,2023-12-08,congestion,Severe congestion reported at West India container terminals,-0.535,0.672
+N00350,Red Sea,2023-12-09,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.794,0.923
+N00269,Arabian Sea,2023-12-18,strike,Dock workers strike at Arabian Sea ports causes vessel delays,-0.77,0.887
+N00028,Red Sea,2023-12-18,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.804,0.906
+N00302,Strait of Hormuz,2023-12-19,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.401,0.652
+N00140,Bay of Bengal,2023-12-27,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.532,0.692
+N00039,East India,2023-12-28,sanction,New trade sanctions impact cargo flows through East India,-0.618,0.666
+N00363,Red Sea,2024-01-04,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.709,0.795
+N00441,Strait of Hormuz,2024-01-05,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.807,0.868
+N00430,Bay of Bengal,2024-01-10,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.909,0.89
+N00258,Bay of Bengal,2024-01-12,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.584,0.79
+N00034,Malacca Strait,2024-01-13,sanction,New trade sanctions impact cargo flows through Malacca Strait,-0.766,0.662
+N00351,West India,2024-01-14,closure,Port closure announced at West India due to infrastructure damage,-0.824,1.0
+N00345,West India,2024-01-15,congestion,Severe congestion reported at West India container terminals,-0.612,0.61
+N00066,Arabian Sea,2024-01-15,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.549,0.715
+N00355,East India,2024-01-15,congestion,Severe congestion reported at East India container terminals,-0.387,0.58
+N00078,East India,2024-01-16,normal,Trade flows operating normally through East India corridor,0.052,0.028
+N00358,Strait of Hormuz,2024-01-17,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.535,0.181
+N00026,West India,2024-01-18,congestion,Severe congestion reported at West India container terminals,-0.412,0.626
+N00165,Malacca Strait,2024-01-21,congestion,Severe congestion reported at Malacca Strait container terminals,-0.496,0.612
+N00184,West India,2024-01-22,congestion,Severe congestion reported at West India container terminals,-0.542,0.55
+N00187,Bay of Bengal,2024-01-23,recovery,Port congestion easing at Bay of Bengal terminals after clearance,0.379,0.186
+N00006,Malacca Strait,2024-01-25,strike,Dock workers strike at Malacca Strait ports causes vessel delays,-0.718,0.754
+N00128,West India,2024-01-29,sanction,New trade sanctions impact cargo flows through West India,-0.453,0.721
+N00053,Strait of Hormuz,2024-02-02,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.896,1.0
+N00203,Strait of Hormuz,2024-02-02,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.985,0.873
+N00024,West India,2024-02-05,war_risk,War risk surcharge applied to West India shipping lanes,-0.755,0.884
+N00291,Bay of Bengal,2024-02-06,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.538,0.627
+N00147,West India,2024-02-08,war_risk,War risk surcharge applied to West India shipping lanes,-0.899,0.875
+N00428,Strait of Hormuz,2024-02-08,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.847,1.0
+N00365,East India,2024-02-10,congestion,Severe congestion reported at East India container terminals,-0.491,0.64
+N00075,Red Sea,2024-02-15,closure,Port closure announced at Red Sea due to infrastructure damage,-0.923,1.0
+N00141,Red Sea,2024-02-16,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.786,0.908
+N00046,Red Sea,2024-02-18,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.857,0.816
+N00346,Bay of Bengal,2024-02-19,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.66,0.707
+N00260,East India,2024-03-03,strike,Dock workers strike at East India ports causes vessel delays,-0.646,0.753
+N00036,West India,2024-03-07,strike,Dock workers strike at West India ports causes vessel delays,-0.706,0.79
+N00220,Red Sea,2024-03-14,normal,Trade flows operating normally through Red Sea corridor,0.081,0.111
+N00368,Red Sea,2024-03-16,congestion,Severe congestion reported at Red Sea container terminals,-0.629,0.55
+N00009,East India,2024-03-16,congestion,Severe congestion reported at East India container terminals,-0.615,0.544
+N00159,Red Sea,2024-03-18,congestion,Severe congestion reported at Red Sea container terminals,-0.331,0.678
+N00112,West India,2024-03-20,normal,Trade flows operating normally through West India corridor,0.358,0.09
+N00285,West India,2024-03-22,storm,"Cyclone warning issued for West India coast, ports on alert",-0.79,0.912
+N00211,East India,2024-03-24,sanction,New trade sanctions impact cargo flows through East India,-0.66,0.706
+N00137,Malacca Strait,2024-03-25,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.796,1.0
+N00379,Strait of Hormuz,2024-03-28,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.702,1.0
+N00396,Strait of Hormuz,2024-03-29,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.767,0.681
+N00070,East India,2024-04-03,sanction,New trade sanctions impact cargo flows through East India,-0.586,0.751
+N00303,West India,2024-04-04,normal,Trade flows operating normally through West India corridor,0.043,0.094
+N00063,Bay of Bengal,2024-04-04,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.54,0.706
+N00058,Arabian Sea,2024-04-05,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.637,0.63
+N00442,Arabian Sea,2024-04-06,strike,Dock workers strike at Arabian Sea ports causes vessel delays,-0.777,0.759
+N00314,Red Sea,2024-04-06,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.698,0.827
+N00469,Strait of Hormuz,2024-04-06,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.463,0.27
+N00077,Malacca Strait,2024-04-07,normal,Trade flows operating normally through Malacca Strait corridor,0.079,0.043
+N00249,Arabian Sea,2024-04-08,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.297,0.239
+N00146,Arabian Sea,2024-04-12,normal,Trade flows operating normally through Arabian Sea corridor,0.05,0.032
+N00083,West India,2024-04-12,sanction,New trade sanctions impact cargo flows through West India,-0.494,0.64
+N00449,West India,2024-04-15,sanction,New trade sanctions impact cargo flows through West India,-0.552,0.667
+N00027,Red Sea,2024-04-16,closure,Port closure announced at Red Sea due to infrastructure damage,-0.776,1.0
+N00323,Strait of Hormuz,2024-04-26,recovery,Port congestion easing at Strait of Hormuz terminals after clearance,0.512,0.179
+N00032,Malacca Strait,2024-04-27,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.659,0.907
+N00337,Red Sea,2024-05-03,sanction,New trade sanctions impact cargo flows through Red Sea,-0.484,0.735
+N00310,West India,2024-05-05,war_risk,War risk surcharge applied to West India shipping lanes,-0.793,1.0
+N00308,West India,2024-05-06,congestion,Severe congestion reported at West India container terminals,-0.559,0.657
+N00326,Malacca Strait,2024-05-09,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.98,1.0
+N00467,Bay of Bengal,2024-05-11,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.685,0.64
+N00178,Malacca Strait,2024-05-29,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.95,1.0
+N00311,West India,2024-06-06,congestion,Severe congestion reported at West India container terminals,-0.773,0.651
+N00130,Strait of Hormuz,2024-06-12,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.703,0.616
+N00157,Bay of Bengal,2024-06-17,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.635,0.703
+N00173,Strait of Hormuz,2024-06-18,normal,Trade flows operating normally through Strait of Hormuz corridor,0.084,0.175
+N00374,Bay of Bengal,2024-06-22,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.636,0.776
+N00261,East India,2024-06-25,war_risk,War risk surcharge applied to East India shipping lanes,-1.025,0.81
+N00225,East India,2024-06-25,strike,Dock workers strike at East India ports causes vessel delays,-0.641,0.822
+N00133,Strait of Hormuz,2024-06-25,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.86,0.871
+N00306,Strait of Hormuz,2024-06-25,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.558,0.621
+N00228,Bay of Bengal,2024-07-02,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.893,0.887
+N00023,Malacca Strait,2024-07-03,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.91,0.823
+N00164,Malacca Strait,2024-07-03,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.816,0.892
+N00242,Strait of Hormuz,2024-07-05,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.807,0.953
+N00214,East India,2024-07-05,normal,Trade flows operating normally through East India corridor,0.047,0.09
+N00417,West India,2024-07-05,recovery,Port congestion easing at West India terminals after clearance,0.453,0.237
+N00031,Red Sea,2024-07-08,closure,Port closure announced at Red Sea due to infrastructure damage,-0.828,1.0
+N00096,Red Sea,2024-07-13,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.819,0.908
+N00448,West India,2024-07-14,closure,Port closure announced at West India due to infrastructure damage,-0.82,1.0
+N00290,West India,2024-07-16,war_risk,War risk surcharge applied to West India shipping lanes,-0.666,0.86
+N00190,East India,2024-07-22,recovery,Port congestion easing at East India terminals after clearance,0.65,0.208
+N00359,Red Sea,2024-07-24,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.838,0.843
+N00057,Bay of Bengal,2024-07-24,war_risk,War risk surcharge applied to Bay of Bengal shipping lanes,-0.764,0.836
+N00188,Arabian Sea,2024-07-27,war_risk,War risk surcharge applied to Arabian Sea shipping lanes,-0.805,0.902
+N00068,East India,2024-07-28,recovery,Port congestion easing at East India terminals after clearance,0.532,0.181
+N00277,Bay of Bengal,2024-08-02,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.576,0.898
+N00341,West India,2024-08-02,congestion,Severe congestion reported at West India container terminals,-0.685,0.599
+N00335,Malacca Strait,2024-08-03,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.404,0.17
+N00230,West India,2024-08-04,sanction,New trade sanctions impact cargo flows through West India,-0.774,0.738
+N00320,Red Sea,2024-08-04,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.689,0.75
+N00238,Strait of Hormuz,2024-08-08,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.818,0.904
+N00239,Strait of Hormuz,2024-08-09,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.382,0.608
+N00356,Red Sea,2024-08-12,normal,Trade flows operating normally through Red Sea corridor,0.096,0.026
+N00099,Malacca Strait,2024-08-16,closure,Port closure announced at Malacca Strait due to infrastructure damage,-0.972,1.0
+N00443,Malacca Strait,2024-08-19,sanction,New trade sanctions impact cargo flows through Malacca Strait,-0.475,0.712
+N00390,Strait of Hormuz,2024-08-20,closure,Port closure announced at Strait of Hormuz due to infrastructure damage,-0.73,1.0
+N00370,Red Sea,2024-08-21,recovery,Port congestion easing at Red Sea terminals after clearance,0.697,0.218
+N00361,Arabian Sea,2024-08-21,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.909,1.0
+N00017,Bay of Bengal,2024-08-22,congestion,Severe congestion reported at Bay of Bengal container terminals,-0.485,0.672
+N00219,West India,2024-08-24,storm,"Cyclone warning issued for West India coast, ports on alert",-0.833,0.905
+N00357,Strait of Hormuz,2024-08-29,normal,Trade flows operating normally through Strait of Hormuz corridor,0.267,0.162
+N00201,Bay of Bengal,2024-08-30,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.7,0.817
+N00257,Strait of Hormuz,2024-09-01,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.719,0.825
+N00150,East India,2024-09-01,storm,"Cyclone warning issued for East India coast, ports on alert",-0.821,0.924
+N00138,Red Sea,2024-09-02,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.743,0.775
+N00259,Arabian Sea,2024-09-03,strike,Dock workers strike at Arabian Sea ports causes vessel delays,-0.672,0.717
+N00191,Strait of Hormuz,2024-09-04,strike,Dock workers strike at Strait of Hormuz ports causes vessel delays,-0.739,0.816
+N00021,Strait of Hormuz,2024-09-05,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.478,0.565
+N00152,Malacca Strait,2024-09-10,congestion,Severe congestion reported at Malacca Strait container terminals,-0.609,0.597
+N00391,Malacca Strait,2024-09-10,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.485,0.22
+N00108,Malacca Strait,2024-09-15,normal,Trade flows operating normally through Malacca Strait corridor,0.14,0.026
+N00240,East India,2024-09-16,normal,Trade flows operating normally through East India corridor,0.24,0.074
+N00445,West India,2024-09-19,sanction,New trade sanctions impact cargo flows through West India,-0.669,0.632
+N00347,Arabian Sea,2024-09-21,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.753,0.737
+N00202,East India,2024-09-22,recovery,Port congestion easing at East India terminals after clearance,0.574,0.211
+N00218,Arabian Sea,2024-09-27,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.715,1.0
+N00283,East India,2024-09-27,normal,Trade flows operating normally through East India corridor,0.074,0.095
+N00226,Malacca Strait,2024-10-02,congestion,Severe congestion reported at Malacca Strait container terminals,-0.54,0.538
+N00232,Arabian Sea,2024-10-02,closure,Port closure announced at Arabian Sea due to infrastructure damage,-0.781,0.987
+N00170,Red Sea,2024-10-03,storm,"Cyclone warning issued for Red Sea coast, ports on alert",-0.734,0.867
+N00264,Red Sea,2024-10-06,sanction,New trade sanctions impact cargo flows through Red Sea,-0.57,0.711
+N00126,Arabian Sea,2024-10-08,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.647,0.713
+N00422,Bay of Bengal,2024-10-15,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.726,0.688
+N00354,Bay of Bengal,2024-10-19,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.764,0.915
+N00074,East India,2024-10-20,strike,Dock workers strike at East India ports causes vessel delays,-0.89,0.814
+N00426,East India,2024-10-22,closure,Port closure announced at East India due to infrastructure damage,-1.007,1.0
+N00420,Malacca Strait,2024-10-25,storm,"Cyclone warning issued for Malacca Strait coast, ports on alert",-0.672,0.891
+N00185,East India,2024-10-26,strike,Dock workers strike at East India ports causes vessel delays,-0.512,0.783
+N00427,Arabian Sea,2024-10-29,congestion,Severe congestion reported at Arabian Sea container terminals,-0.571,0.603
+N00081,West India,2024-10-30,closure,Port closure announced at West India due to infrastructure damage,-1.125,1.0
+N00438,Malacca Strait,2024-10-30,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.712,0.193
+N00440,Red Sea,2024-10-31,sanction,New trade sanctions impact cargo flows through Red Sea,-0.647,0.768
+N00349,Red Sea,2024-11-01,war_risk,War risk surcharge applied to Red Sea shipping lanes,-0.79,0.939
+N00296,Strait of Hormuz,2024-11-03,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.594,0.835
+N00372,West India,2024-11-03,strike,Dock workers strike at West India ports causes vessel delays,-0.642,0.84
+N00462,Strait of Hormuz,2024-11-04,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.632,0.705
+N00095,Arabian Sea,2024-11-07,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.622,0.887
+N00332,Bay of Bengal,2024-11-07,closure,Port closure announced at Bay of Bengal due to infrastructure damage,-0.859,0.994
+N00451,Malacca Strait,2024-11-10,war_risk,War risk surcharge applied to Malacca Strait shipping lanes,-0.843,0.856
+N00014,Bay of Bengal,2024-11-12,sanction,New trade sanctions impact cargo flows through Bay of Bengal,-0.639,0.727
+N00352,Strait of Hormuz,2024-11-13,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.817,0.852
+N00253,West India,2024-11-17,congestion,Severe congestion reported at West India container terminals,-0.374,0.563
+N00444,East India,2024-11-18,strike,Dock workers strike at East India ports causes vessel delays,-0.863,0.769
+N00274,Bay of Bengal,2024-11-19,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.659,0.887
+N00217,Arabian Sea,2024-11-19,storm,"Cyclone warning issued for Arabian Sea coast, ports on alert",-0.889,0.893
+N00265,Strait of Hormuz,2024-11-20,war_risk,War risk surcharge applied to Strait of Hormuz shipping lanes,-0.765,0.859
+N00393,Strait of Hormuz,2024-11-25,congestion,Severe congestion reported at Strait of Hormuz container terminals,-0.44,0.537
+N00002,East India,2024-11-27,closure,Port closure announced at East India due to infrastructure damage,-1.044,1.0
+N00410,Strait of Hormuz,2024-11-27,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.568,0.719
+N00423,Arabian Sea,2024-11-29,recovery,Port congestion easing at Arabian Sea terminals after clearance,0.588,0.179
+N00019,West India,2024-12-05,storm,"Cyclone warning issued for West India coast, ports on alert",-0.786,0.928
+N00174,West India,2024-12-05,normal,Trade flows operating normally through West India corridor,-0.033,0.069
+N00003,Bay of Bengal,2024-12-05,storm,"Cyclone warning issued for Bay of Bengal coast, ports on alert",-0.77,0.802
+N00263,Arabian Sea,2024-12-05,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.437,0.741
+N00461,West India,2024-12-07,congestion,Severe congestion reported at West India container terminals,-0.37,0.568
+N00142,East India,2024-12-09,strike,Dock workers strike at East India ports causes vessel delays,-0.769,0.783
+N00268,Red Sea,2024-12-11,sanction,New trade sanctions impact cargo flows through Red Sea,-0.601,0.67
+N00343,Arabian Sea,2024-12-11,sanction,New trade sanctions impact cargo flows through Arabian Sea,-0.685,0.733
+N00169,East India,2024-12-12,congestion,Severe congestion reported at East India container terminals,-0.342,0.628
+N00431,Red Sea,2024-12-13,normal,Trade flows operating normally through Red Sea corridor,0.131,0.103
+N00158,Bay of Bengal,2024-12-13,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.772,0.819
+N00322,East India,2024-12-13,storm,"Cyclone warning issued for East India coast, ports on alert",-0.894,0.917
+N00004,Bay of Bengal,2024-12-14,strike,Dock workers strike at Bay of Bengal ports causes vessel delays,-0.727,0.717
+N00056,Arabian Sea,2024-12-15,normal,Trade flows operating normally through Arabian Sea corridor,0.145,0.088
+N00122,Strait of Hormuz,2024-12-16,storm,"Cyclone warning issued for Strait of Hormuz coast, ports on alert",-0.69,0.945
+N00060,East India,2024-12-17,normal,Trade flows operating normally through East India corridor,0.005,0.057
+N00378,West India,2024-12-18,storm,"Cyclone warning issued for West India coast, ports on alert",-0.859,0.857
+N00022,Red Sea,2024-12-22,strike,Dock workers strike at Red Sea ports causes vessel delays,-0.57,0.854
+N00321,East India,2024-12-23,normal,Trade flows operating normally through East India corridor,0.161,0.141
+N00055,Strait of Hormuz,2024-12-26,sanction,New trade sanctions impact cargo flows through Strait of Hormuz,-0.568,0.696
+N00418,East India,2024-12-28,war_risk,War risk surcharge applied to East India shipping lanes,-0.859,0.891
+N00468,Malacca Strait,2024-12-30,recovery,Port congestion easing at Malacca Strait terminals after clearance,0.489,0.203
+N00176,Red Sea,2024-12-31,congestion,Severe congestion reported at Red Sea container terminals,-0.551,0.607

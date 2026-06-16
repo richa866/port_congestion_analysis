@@ -1,0 +1,201 @@
+vessel_id,imo_number,vessel_type,capacity_teu,operator_name,flag_country,avg_speed_knots
+V001,IMO9000001,Container,4648,Maersk,Hong Kong,16.2
+V002,IMO9000002,Container,8314,COSCO,Hong Kong,14.8
+V003,IMO9000003,Container,18870,MSC,Singapore,17.4
+V004,IMO9000004,Container,1976,MSC,Panama,15.9
+V005,IMO9000005,Container,1869,Anglo-Eastern,Panama,19.7
+V006,IMO9000006,Container,18856,Great Eastern,Panama,17.6
+V007,IMO9000007,Container,10115,Maersk,Panama,19.6
+V008,IMO9000008,Container,12149,Hapag-Lloyd,Panama,15.7
+V009,IMO9000009,Container,12029,MSC,India,17.0
+V010,IMO9000010,Container,12763,SCI,Singapore,16.1
+V011,IMO9000011,Container,2423,Shipping Corp India,Singapore,15.0
+V012,IMO9000012,Container,13403,MSC,Singapore,16.3
+V013,IMO9000013,Container,12850,Synergy Marine,Panama,19.6
+V014,IMO9000014,Container,2501,Evergreen,Liberia,21.9
+V015,IMO9000015,Container,8628,MSC,Marshall Islands,16.2
+V016,IMO9000016,Container,12954,COSCO,Liberia,16.8
+V017,IMO9000017,Container,9748,MSC,Singapore,19.1
+V018,IMO9000018,Container,18502,Evergreen,Panama,17.7
+V019,IMO9000019,Container,9845,Anglo-Eastern,Panama,19.5
+V020,IMO9000020,Container,2832,Evergreen,India,20.4
+V021,IMO9000021,Container,14145,Hapag-Lloyd,India,15.7
+V022,IMO9000022,Container,19585,SCI,Panama,19.2
+V023,IMO9000023,Container,13964,Shipping Corp India,Panama,16.1
+V024,IMO9000024,Container,9081,Anglo-Eastern,Singapore,16.1
+V025,IMO9000025,Container,15038,Synergy Marine,Marshall Islands,16.9
+V026,IMO9000026,Container,5532,Anglo-Eastern,Marshall Islands,14.7
+V027,IMO9000027,Container,2543,MSC,Panama,19.0
+V028,IMO9000028,Container,14833,Synergy Marine,India,17.1
+V029,IMO9000029,Container,16337,Anglo-Eastern,Liberia,21.8
+V030,IMO9000030,Container,1376,MSC,Hong Kong,21.1
+V031,IMO9000031,Container,9743,SCI,India,16.3
+V032,IMO9000032,Container,6182,Shipping Corp India,India,21.6
+V033,IMO9000033,Container,9630,Anglo-Eastern,Panama,18.1
+V034,IMO9000034,Container,4486,Hapag-Lloyd,Hong Kong,18.1
+V035,IMO9000035,Container,7517,COSCO,Liberia,20.1
+V036,IMO9000036,Container,18674,Anglo-Eastern,India,18.8
+V037,IMO9000037,Container,17010,Maersk,India,21.4
+V038,IMO9000038,Container,11076,Evergreen,India,15.9
+V039,IMO9000039,Container,19591,MSC,India,19.9
+V040,IMO9000040,Container,3267,Anglo-Eastern,Panama,15.0
+V041,IMO9000041,Container,16574,Anglo-Eastern,Panama,16.1
+V042,IMO9000042,Container,14865,Evergreen,Singapore,20.0
+V043,IMO9000043,Container,7591,Hapag-Lloyd,Marshall Islands,22.0
+V044,IMO9000044,Container,13236,Shipping Corp India,Singapore,17.6
+V045,IMO9000045,Container,9123,Evergreen,India,16.7
+V046,IMO9000046,Container,19150,Evergreen,Singapore,15.8
+V047,IMO9000047,Container,3326,Maersk,Panama,14.5
+V048,IMO9000048,Container,2029,SCI,India,18.1
+V049,IMO9000049,Container,10125,Shipping Corp India,Panama,18.3
+V050,IMO9000050,Container,19711,Synergy Marine,Marshall Islands,15.9
+V051,IMO9000051,Container,16498,Great Eastern,Panama,14.8
+V052,IMO9000052,Container,15124,SCI,Marshall Islands,17.3
+V053,IMO9000053,Container,2775,MSC,India,17.2
+V054,IMO9000054,Container,12118,MSC,Panama,15.5
+V055,IMO9000055,Container,18573,Shipping Corp India,Panama,17.4
+V056,IMO9000056,Container,10127,Shipping Corp India,Panama,21.0
+V057,IMO9000057,Container,3470,Shipping Corp India,Singapore,14.8
+V058,IMO9000058,Container,18713,Maersk,India,21.4
+V059,IMO9000059,Container,8745,COSCO,Marshall Islands,17.9
+V060,IMO9000060,Container,8004,Great Eastern,India,15.3
+V061,IMO9000061,Container,1070,Great Eastern,Liberia,21.4
+V062,IMO9000062,Container,15909,Hapag-Lloyd,Marshall Islands,19.6
+V063,IMO9000063,Container,19211,Shipping Corp India,Panama,15.5
+V064,IMO9000064,Container,8133,Maersk,Singapore,19.9
+V065,IMO9000065,Container,2997,SCI,India,14.4
+V066,IMO9000066,Container,16623,Anglo-Eastern,Singapore,15.3
+V067,IMO9000067,Container,17640,MSC,Panama,14.5
+V068,IMO9000068,Container,3226,Evergreen,Marshall Islands,15.0
+V069,IMO9000069,Container,19667,Evergreen,Singapore,18.8
+V070,IMO9000070,Container,3686,Great Eastern,Hong Kong,18.7
+V071,IMO9000071,Container,18130,SCI,Liberia,15.6
+V072,IMO9000072,Container,11295,Evergreen,Liberia,17.2
+V073,IMO9000073,Container,10830,Shipping Corp India,Liberia,21.4
+V074,IMO9000074,Container,3377,Maersk,Marshall Islands,19.0
+V075,IMO9000075,Container,19448,MSC,India,18.3
+V076,IMO9000076,Container,17576,Hapag-Lloyd,Panama,21.5
+V077,IMO9000077,Container,3254,Evergreen,Liberia,16.3
+V078,IMO9000078,Container,15358,Anglo-Eastern,Hong Kong,16.4
+V079,IMO9000079,Container,18332,Maersk,Hong Kong,20.5
+V080,IMO9000080,Container,10810,MSC,Panama,16.1
+V081,IMO9000081,Bulk,58058,Anglo-Eastern,Panama,11.4
+V082,IMO9000082,Bulk,188552,Evergreen,Hong Kong,11.7
+V083,IMO9000083,Bulk,196261,Hapag-Lloyd,Singapore,12.4
+V084,IMO9000084,Bulk,43316,MSC,Hong Kong,12.1
+V085,IMO9000085,Bulk,102530,Maersk,India,11.7
+V086,IMO9000086,Bulk,64293,Hapag-Lloyd,Panama,13.7
+V087,IMO9000087,Bulk,174619,Great Eastern,Singapore,10.0
+V088,IMO9000088,Bulk,49724,COSCO,Singapore,10.2
+V089,IMO9000089,Bulk,126787,Synergy Marine,Singapore,10.7
+V090,IMO9000090,Bulk,63409,Maersk,Liberia,11.8
+V091,IMO9000091,Bulk,40458,SCI,Panama,13.4
+V092,IMO9000092,Bulk,56946,SCI,Singapore,14.4
+V093,IMO9000093,Bulk,136529,Synergy Marine,Hong Kong,10.8
+V094,IMO9000094,Bulk,92059,COSCO,Panama,14.4
+V095,IMO9000095,Bulk,36497,COSCO,Hong Kong,14.6
+V096,IMO9000096,Bulk,137928,Evergreen,Liberia,10.8
+V097,IMO9000097,Bulk,58336,Great Eastern,India,14.3
+V098,IMO9000098,Bulk,88309,Evergreen,Marshall Islands,11.7
+V099,IMO9000099,Bulk,89662,Evergreen,India,13.3
+V100,IMO9000100,Bulk,134455,SCI,Liberia,14.3
+V101,IMO9000101,Bulk,103170,SCI,Hong Kong,12.5
+V102,IMO9000102,Bulk,170565,SCI,India,10.6
+V103,IMO9000103,Bulk,98475,COSCO,Singapore,14.8
+V104,IMO9000104,Bulk,99590,Maersk,India,13.0
+V105,IMO9000105,Bulk,120619,SCI,Marshall Islands,13.0
+V106,IMO9000106,Bulk,164066,MSC,Marshall Islands,14.5
+V107,IMO9000107,Bulk,79828,Hapag-Lloyd,India,13.5
+V108,IMO9000108,Bulk,30443,Anglo-Eastern,Singapore,13.4
+V109,IMO9000109,Bulk,81651,SCI,Marshall Islands,10.3
+V110,IMO9000110,Bulk,116559,Synergy Marine,Liberia,13.3
+V111,IMO9000111,Bulk,62669,Hapag-Lloyd,Singapore,11.5
+V112,IMO9000112,Bulk,137057,SCI,Marshall Islands,13.5
+V113,IMO9000113,Bulk,175335,COSCO,Panama,12.1
+V114,IMO9000114,Bulk,129390,COSCO,Singapore,12.8
+V115,IMO9000115,Bulk,136450,Anglo-Eastern,India,11.5
+V116,IMO9000116,Bulk,85098,Great Eastern,Singapore,13.0
+V117,IMO9000117,Bulk,114475,Shipping Corp India,Marshall Islands,12.2
+V118,IMO9000118,Bulk,86020,Anglo-Eastern,Marshall Islands,14.0
+V119,IMO9000119,Bulk,74483,MSC,Liberia,12.6
+V120,IMO9000120,Bulk,195921,Synergy Marine,Liberia,10.5
+V121,IMO9000121,Bulk,91569,Hapag-Lloyd,Panama,14.0
+V122,IMO9000122,Bulk,68627,Maersk,India,11.2
+V123,IMO9000123,Bulk,154554,Synergy Marine,India,12.3
+V124,IMO9000124,Bulk,195089,Synergy Marine,Panama,13.6
+V125,IMO9000125,Bulk,130657,Shipping Corp India,Marshall Islands,11.2
+V126,IMO9000126,Bulk,31453,MSC,Marshall Islands,11.1
+V127,IMO9000127,Bulk,165779,Shipping Corp India,India,12.8
+V128,IMO9000128,Bulk,61813,Shipping Corp India,Panama,14.0
+V129,IMO9000129,Bulk,169233,Anglo-Eastern,Singapore,11.6
+V130,IMO9000130,Bulk,146017,Synergy Marine,Hong Kong,14.5
+V131,IMO9000131,Bulk,141867,Anglo-Eastern,Marshall Islands,14.5
+V132,IMO9000132,Bulk,154433,Shipping Corp India,Liberia,13.8
+V133,IMO9000133,Bulk,197159,Hapag-Lloyd,Singapore,12.4
+V134,IMO9000134,Bulk,92716,Hapag-Lloyd,Marshall Islands,10.4
+V135,IMO9000135,Bulk,104901,Evergreen,Liberia,11.7
+V136,IMO9000136,Bulk,171597,MSC,Panama,10.8
+V137,IMO9000137,Bulk,130410,COSCO,Hong Kong,11.1
+V138,IMO9000138,Bulk,138755,Great Eastern,Liberia,12.7
+V139,IMO9000139,Bulk,138992,Maersk,Panama,14.2
+V140,IMO9000140,Bulk,132099,Synergy Marine,Hong Kong,10.1
+V141,IMO9000141,Bulk,180913,Great Eastern,Marshall Islands,10.0
+V142,IMO9000142,Bulk,122211,Hapag-Lloyd,Marshall Islands,14.3
+V143,IMO9000143,Bulk,139843,Anglo-Eastern,Hong Kong,13.7
+V144,IMO9000144,Bulk,188139,Evergreen,Marshall Islands,11.1
+V145,IMO9000145,Bulk,144251,Shipping Corp India,India,11.9
+V146,IMO9000146,Bulk,135989,COSCO,Marshall Islands,14.6
+V147,IMO9000147,Bulk,193120,Anglo-Eastern,India,14.5
+V148,IMO9000148,Bulk,185161,Synergy Marine,Hong Kong,10.1
+V149,IMO9000149,Bulk,198492,Great Eastern,Panama,14.3
+V150,IMO9000150,Bulk,77639,Maersk,Liberia,11.9
+V151,IMO9000151,Bulk,85485,Shipping Corp India,Liberia,11.7
+V152,IMO9000152,Bulk,129385,Hapag-Lloyd,Marshall Islands,11.3
+V153,IMO9000153,Bulk,51471,Shipping Corp India,India,13.7
+V154,IMO9000154,Bulk,43653,SCI,Panama,13.3
+V155,IMO9000155,Bulk,40553,Maersk,Panama,11.0
+V156,IMO9000156,Bulk,35342,Synergy Marine,Panama,11.2
+V157,IMO9000157,Bulk,154141,MSC,Singapore,14.7
+V158,IMO9000158,Bulk,151905,Hapag-Lloyd,Liberia,10.8
+V159,IMO9000159,Bulk,189186,MSC,Panama,14.8
+V160,IMO9000160,Bulk,58337,Synergy Marine,India,14.6
+V161,IMO9000161,Tanker,200941,Great Eastern,Marshall Islands,15.8
+V162,IMO9000162,Tanker,101990,MSC,Singapore,14.8
+V163,IMO9000163,Tanker,214427,Evergreen,India,14.8
+V164,IMO9000164,Tanker,129058,Synergy Marine,India,15.2
+V165,IMO9000165,Tanker,198355,Maersk,Liberia,14.1
+V166,IMO9000166,Tanker,223413,SCI,India,14.0
+V167,IMO9000167,Tanker,139451,Maersk,Marshall Islands,15.3
+V168,IMO9000168,Tanker,77666,Great Eastern,Liberia,14.5
+V169,IMO9000169,Tanker,267240,Shipping Corp India,Hong Kong,12.6
+V170,IMO9000170,Tanker,96173,Anglo-Eastern,Hong Kong,13.1
+V171,IMO9000171,Tanker,261864,Anglo-Eastern,Marshall Islands,13.9
+V172,IMO9000172,Tanker,266461,Synergy Marine,Liberia,13.3
+V173,IMO9000173,Tanker,114355,MSC,Liberia,15.5
+V174,IMO9000174,Tanker,113927,Shipping Corp India,Singapore,14.4
+V175,IMO9000175,Tanker,149349,SCI,India,14.0
+V176,IMO9000176,Tanker,135200,COSCO,Marshall Islands,12.8
+V177,IMO9000177,Tanker,259146,Hapag-Lloyd,Liberia,13.1
+V178,IMO9000178,Tanker,206278,Hapag-Lloyd,Singapore,12.0
+V179,IMO9000179,Tanker,298528,Evergreen,India,13.0
+V180,IMO9000180,Tanker,156542,Shipping Corp India,Singapore,15.0
+V181,IMO9000181,Tanker,231039,Shipping Corp India,Hong Kong,14.8
+V182,IMO9000182,Tanker,167486,Maersk,India,13.2
+V183,IMO9000183,Tanker,156011,Evergreen,Liberia,14.7
+V184,IMO9000184,Tanker,146736,Shipping Corp India,Singapore,14.1
+V185,IMO9000185,Tanker,161543,Anglo-Eastern,Liberia,13.4
+V186,IMO9000186,Tanker,168946,Hapag-Lloyd,Liberia,13.0
+V187,IMO9000187,Tanker,81629,Evergreen,Liberia,12.5
+V188,IMO9000188,Tanker,190473,COSCO,Panama,12.9
+V189,IMO9000189,Tanker,176929,Hapag-Lloyd,Hong Kong,14.4
+V190,IMO9000190,Tanker,249283,Anglo-Eastern,Singapore,13.1
+V191,IMO9000191,Tanker,76352,Evergreen,Liberia,12.9
+V192,IMO9000192,Tanker,97039,Hapag-Lloyd,India,14.8
+V193,IMO9000193,Tanker,83182,Hapag-Lloyd,India,15.9
+V194,IMO9000194,Tanker,195059,Hapag-Lloyd,Hong Kong,15.8
+V195,IMO9000195,Tanker,217213,Shipping Corp India,India,15.5
+V196,IMO9000196,Tanker,200487,Hapag-Lloyd,Marshall Islands,13.9
+V197,IMO9000197,Tanker,139314,COSCO,India,13.0
+V198,IMO9000198,Tanker,275895,Shipping Corp India,India,15.3
+V199,IMO9000199,Tanker,155043,Shipping Corp India,India,14.3
+V200,IMO9000200,Tanker,229949,Maersk,Panama,12.6

@@ -1,0 +1,11 @@
+route_id,origin,destination,corridor,distance_nm
+R01,P01,P04,JNPT–Chennai,840
+R02,P01,P07,JNPT–Cochin,900
+R03,P04,P06,Chennai–Vizag,620
+R04,P02,P01,Mundra–JNPT,310
+R05,SGSIN,P01,Singapore–JNPT,2650
+R06,CNSHA,P01,Shanghai–JNPT,4800
+R07,AEDXB,P01,Dubai–JNPT,1200
+R08,NLRTM,P01,Rotterdam–JNPT,7800
+R09,CNSHA,P04,Shanghai–Chennai,5100
+R10,SGSIN,P07,Singapore–Cochin,2200
