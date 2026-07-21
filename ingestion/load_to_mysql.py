@@ -9,13 +9,15 @@ import pandas as pd
 import mysql.connector
 import os
 from datetime import date, datetime
+from dotenv import load_dotenv
 
+load_dotenv()
 
-HOST     = "127.0.0.1"
-PORT     = 3306
-USER     = "root"
-PASSWORD = "richasql@2006"   # ← change this
-DATABASE = "port_congestion"
+HOST     = os.environ.get("MYSQL_HOST", "127.0.0.1")
+PORT     = int(os.environ.get("MYSQL_PORT", 3306))
+USER     = os.environ.get("MYSQL_USER", "root")
+PASSWORD = os.environ.get("SQLPASSWORD")
+DATABASE = os.environ.get("MYSQL_DATABASE", "port_congestion")
 
 # Path to synthetic CSVs
 DATA_PATH = os.path.join(os.path.dirname(__file__), '..', 'data', 'synthetic')
