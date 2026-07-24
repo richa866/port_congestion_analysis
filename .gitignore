@@ -8,6 +8,9 @@ node_modules/
 # Logs
 *.log
 
+# CatBoost auto-generated training artifacts
+catboost_info/
+
 # Build folders
 dist/
 build/
